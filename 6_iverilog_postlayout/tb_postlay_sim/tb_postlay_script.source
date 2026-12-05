@@ -1,0 +1,27 @@
+#============================ PROJECT FOLDER NAME =============================================
+export PROJECT_NAME=riscv16
+
+#================================ DESIGN_NAME ===============================================
+export DESIGN_NAME=riscv16
+
+#============================ DESIGN_TOP_CELL_NAME ===========================================
+export DESIGN_TOP_CELL_NAME=riscv16
+
+#============================ TESTBENCH_TOP_CELL_NAME ========================================
+export TB_VERILOG_FILE=tb_riscv16
+
+export DESIGN_DIR=$OPENLANE_PATH/designs/project_scl_cp8d/$PROJECT_NAME
+
+export OUTPUT_FILE=$DESIGN_DIR/6_iverilog_postlayout/tb_postlay_sim/$TB_VERILOG_FILE.vvp
+
+#===== iverilog SIMULATION COMMAND =========================
+
+iverilog -gspecify -Tmax -o $OUTPUT_FILE \
+$PDK_ROOT/$PDK/libs.ref/digital_cp8d/verilog/cp8d.v \
+$DESIGN_DIR/runs/RUN/results/routing/${DESIGN_NAME}_rt_sim.v \
+$DESIGN_DIR/6_iverilog_postlayout/tb_postlay_sim/$TB_VERILOG_FILE.v
+
+#===== VPP EXECUTION COMMAND ======================
+
+cd $DESIGN_DIR/6_iverilog_postlayout/tb_postlay_sim
+vvp $OUTPUT_FILE

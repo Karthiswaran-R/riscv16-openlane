@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "riscv16",
+    "DESIGN_TOP_CELL_NAME": "riscv16",
+    "DIE_AREA": "0 0 4300 4300",
+    "CORE_AREA": "150 150 4150 4150",
+    "CLOCK_PERIOD": 100,
+    "CLOCK_PORT": "clk",
+    "CLOCK_NET": "ref::$CLOCK_PORT",
+    "RUN_CTS": true,
+    "PL_TARGET_DENSITY": 0.21,
+    "FP_PIN_ORDER_CFG": "dir::pin_order.cfg",
+    "FP_PDN_SKIPTRIM": true
+}

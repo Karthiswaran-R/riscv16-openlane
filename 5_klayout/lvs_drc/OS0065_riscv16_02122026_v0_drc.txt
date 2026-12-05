@@ -1,0 +1,986 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description>SCL DRC runset</description>
+ <original-file/>
+ <generator>drc: script='/opt/pdks/SCL_0.8_\302\265m_PDK/SCL_CP8D_PDK_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/klayout/tech/drc/cp8d_drc.drc'</generator>
+ <top-cell>OS0065</top-cell>
+ <tags>
+ </tags>
+ <categories>
+  <category>
+   <name>1.1.1 &amp; 1.1.2 : Minimum Nwell width violations = 4.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>1.2.2 : Minimum Nwell spacing violations = 7.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>1.3.2 : Minimium spacing Ndiff outside nwell = 3.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>1.3.3 : Minimum spacing Pdiff inside Nwell = 3.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>2.1.1 : Minimum Ndiff Width violations =  2.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>2.1.2 : Minimum Pdiff Width violations =  2.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>2.2.1 : Minimum Ndiff spacing violations =  1.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>2.2.2 : Minimum Pdiff spacing violations =  1.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>2.2.3 : Minimum Pdiff to Ndiff Spacing violations =  1.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>3.1.1 : Shapes present in Nwell_rev XOR Nwell</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.1.1 : Minimum Poly width violations  =  0.8um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.2.1 : Minimum Poly to diffusion spacing violations =  0.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.2.2 : Minimum Poly spacing edge violations = 1.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.3.1 &amp; 4.3.2 : Minimum NMOS length : 0.8um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.3.1 &amp; 4.3.2 : Minimum NMOS Area : 1.6.0umÂ²</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.3.1 &amp; 4.3.2 : Minimum PMOS length : 0.8um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.3.1 &amp; 4.3.2 : Minimum PMOS Area : 1.6.0umÂ²</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.4.1 : Minimum Poly Extension beyond Gate : 1.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.5.1 : Minimum Diffusion extenion beyond Gate violations = 1.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>4.6.1 : Poly dimension exceeds Maximum 30u x 30u</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>6.1.1 and 6.1.2 : Minimum Boron width violations =  3.4um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>6.4.1 : Minimum enclosure of Diffusion by Boron violations =  0.7um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>6.5.1 : Minimum Boron to Ndiff spacing violations = 0.7um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>6.7.1 : Minimum Boron spacing violations =  1.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>5.1.1 : Shapes present in Boron_rev XOR Boron</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.1.1 : Contacts not exactly 1.2u x 1.2u</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.2.1 &amp; 7.2.2 : Maximum Nplus substrate contact size violations</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.2.1 &amp; 7.2.2 : Maximum Pplus substrate contact size violations</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.3.1 : Minimum Contact spacing violations =  1.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.4.1 :  Minimum enclosure of Poly to Contact violations = 0.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.4.2 : Minimum enclosure of Diffusion to Contact violations =  0.7um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.5.1 : Minimum Diffusion contact spacing tO Poly gate = 1.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.6.1 : Minimum Poly contact spacing tO active Gate area = 0.8um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.7.1 : Minimum butted Diffusion Contact width = 2.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.1 : Poly Contact in Diffusion NOT ALLOWED</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>7.2 : Contact NOT IN Poly OR Diffusion AND Metal1</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.1.1 : Minimum Metal1 spacing violations = 1.2um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.2.1 : Minimum Metal1 width violations = 1.7um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.3.1 : Minimum Metal1 enclose to contact violations = 0.4um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.4.1 : Minimum Metal1 enclousure to Pad Contacts =  1.2um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.9.1 : Minimum bonding Pad spacing to Diffusion violations = 10.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.9.2 : Minimum bonding Pad spacing to Poly violations = 30.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.9.3 : Minimum bonding Pad spacing to Contact violations = 15.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.9.4 : Minimum bonding Pad spacing to Metal1 violations = 30.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.10.1 : Minimum enclousure of Metal1 to Pad window violations = 5.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>8.1 : NO Poly allowed underneath bonding Pad Metal1</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>9.1.1 : Exact via width = 1.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>9.2.1 : Minimum via to via spacing violations = 1.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>9.3.1 : Minimum via to contact spacing violations = 1.2um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>9.4.1 : Minimum via to Poly spacing violations = 1.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>9.5.1 : Minimum Metal1 enclose to via violations = 0.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>9.6.1 : Minimum Metal2 enclose to via violations = 0.5um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name> NOTE  Via on poly edges not allowed</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>10.1.1 : Minimum Metal2 to Metal2 spacing violations = 1.4um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>10.2.1 : Minimum Metal2 width violations = 2.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>10.3.2 : Minimum bonding pad spacing to via violations = 15.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>10.3.3 : Minimum bonding pad metal spacing to Metal2 violations = 30.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>10.4.1 : Minimum enclosure of Metal2 to pad violations = 5.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>11.1.1 : Minimum pad window size = 90 X 90 </name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>11.2.1 : Minimum pad to pad spacing violations = 100.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>11.1 : unwanted Nguardbar CONNECTED TO SOURCE/DRAIN OF nmos</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>11.2 : unwanted Pguardbar CUTTING nwell</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>11.3 : pad Metal NOT ON Metal1 OR Metal2 ARE ILLEGAL</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>rnwell width violations = 10.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>@GUIDELINE-3 Bad contact covering nwell resistor</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name> @GUIDELINE-3 Bad contact covering npoly resistor</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>@GUIDELINE-3 Bad contact covering ppoly resistor</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>@GUIDELINE_4_floating_gates  </name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name> @GUIDELINE-6 AVOID PLACING vias ON diff EDGES</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>@GUIDELINE-5 distance pgate welltap &gt; 25.0um  </name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>@GUIDELINE-5 distance ngate subtap &gt; 50.0um</name>
+   <description/>
+   <categories>
+   </categories>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>OS0065</name>
+   <variant/>
+   <layout-name/>
+   <references>
+   </references>
+  </cell>
+  <cell>
+   <name>riscv16</name>
+   <variant/>
+   <layout-name>riscv16</layout-name>
+   <references>
+    <ref>
+     <parent>OS0065</parent>
+     <trans>r0 *1 0,0</trans>
+    </ref>
+   </references>
+  </cell>
+  <cell>
+   <name>frame5mmx5mm</name>
+   <variant/>
+   <layout-name>frame5mmx5mm</layout-name>
+   <references>
+    <ref>
+     <parent>OS0065</parent>
+     <trans>r0 *1 0,0</trans>
+    </ref>
+   </references>
+  </cell>
+ </cells>
+ <items>
+  <item>
+   <tags/>
+   <category>'6.1.1 and 6.1.2 : Minimum Boron width violations =  3.4um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (834.6,879.25;834.019,879.25)|(834.6,882.6;835.181,882.6)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'6.1.1 and 6.1.2 : Minimum Boron width violations =  3.4um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (713.7,1082.05;713.119,1082.05)|(713.7,1085.4;714.281,1085.4)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'6.1.1 and 6.1.2 : Minimum Boron width violations =  3.4um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1244.1,929.95;1243.519,929.95)|(1244.1,933.3;1244.681,933.3)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'8.9.4 : Minimum bonding Pad spacing to Metal1 violations = 30.0um'</category>
+   <cell>frame5mmx5mm</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (84.35,1159.75;174.35,1159.75)/(174.35,1179.45;84.35,1179.45)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.1.1 : Exact via width = 1.5um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge: (2.7,1050.95;2.7,1050.05)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.1.1 : Exact via width = 1.5um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge: (1.2,1050.05;1.2,1050.95)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2077.5,670.45;2077.5,668.95)/(2077.65,667.961;2077.65,671.439)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2099.4,1275.75;2099.4,1277.25)/(2099.35,1278.249;2099.35,1274.751)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1348.2,1580.65;1348.2,1579.15)/(1348.35,1579.6;1348.35,1581.639)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2100.9,1277.25;2100.9,1275.75)/(2101.15,1274.782;2101.15,1278.218)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1436.4,2644.75;1436.4,2646.25)/(1436.35,2647.249;1436.35,2643.751)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1437.9,2646.25;1437.9,2644.75)/(1438.15,2643.782;1438.15,2647.218)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (839.7,768.85;839.7,770.35)/(839.65,771.349;839.65,767.851)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (841.2,770.35;841.2,768.85)/(841.45,767.882;841.45,771.318)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2087.7,1174.5;2087.7,1176)/(2087.65,1176.999;2087.65,1173.501)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (730.5,1124.05;730.5,1125.55)/(730.45,1126.549;730.45,1123.051)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2216.4,1986.15;2216.4,1987.65)/(2216.35,1988.649;2216.35,1985.151)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (863.1,1986.15;863.1,1987.65)/(863.05,1988.649;863.05,1985.151)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1662.6,617.15;1662.6,618.65)/(1662.55,619.649;1662.55,616.151)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1664.1,618.65;1664.1,617.15)/(1664.35,616.182;1664.35,619.5)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2424.6,618.65;2424.6,617.15)/(2424.85,616.182;2424.85,619.5)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (864.6,1987.65;864.6,1986.15)/(864.85,1985.182;864.85,1988.4)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (732,1125.55;732,1124.05)/(732.25,1123.082;732.25,1126.5)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1535.4,1580.65;1535.4,1579.15)/(1535.55,1579.6;1535.55,1581.639)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2423.1,617.15;2423.1,618.65)/(2423.05,619.649;2423.05,616.151)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1920,1630.95;1920,1632.45)/(1919.95,1633.449;1919.95,1629.951)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1921.5,1632.45;1921.5,1630.95)/(1921.75,1629.982;1921.75,1633.418)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2217.9,1987.65;2217.9,1986.15)/(2218.15,1985.182;2218.15,1988.4)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'9.4.1 : Minimum via to Poly spacing violations = 1.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2089.2,1176;2089.2,1174.5)/(2089.45,1173.532;2089.45,1176.968)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.1.1 : Minimum Metal2 to Metal2 spacing violations = 1.4um'</category>
+   <cell>OS0065</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1599.95,0;1599.95,50.099)|(1599.9,48.7;1599.9,0)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.1.1 : Minimum Metal2 to Metal2 spacing violations = 1.4um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2177.15,1431.65;2177.15,1434.15)|(2175.9,1434.78;2175.9,1431.02)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.1.1 : Minimum Metal2 to Metal2 spacing violations = 1.4um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (2184.95,1427.5;2184.95,1430)|(2183.95,1430.98;2183.95,1428)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.1.1 : Minimum Metal2 to Metal2 spacing violations = 1.4um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1564.85,717.7;1564.85,720.2)|(1563.85,721.18;1563.85,718.65)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.1.1 : Minimum Metal2 to Metal2 spacing violations = 1.4um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1599.95,0;1599.95,50.099)|(1599.9,48.7;1599.9,0)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.2.1 : Minimum Metal2 width violations = 2.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1613.673,1471.1;1613.65,1471.1)|(1612.327,1472.6;1612.35,1472.6)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.2.1 : Minimum Metal2 width violations = 2.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1613.65,1471.1;1613.65,1471.08)|(1612.35,1472.6;1612.35,1472.62)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.2.1 : Minimum Metal2 width violations = 2.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1058.55,1783.38;1058.55,1783.4)|(1059.85,1784.92;1059.85,1784.9)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.2.1 : Minimum Metal2 width violations = 2.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1058.55,1783.4;1058.527,1783.4)|(1059.85,1784.9;1059.873,1784.9)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.3.3 : Minimum bonding pad metal spacing to Metal2 violations = 30.0um'</category>
+   <cell>OS0065</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1178.75,100.798;1178.75,118)/(1159.75,118;1159.75,100.798)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.3.3 : Minimum bonding pad metal spacing to Metal2 violations = 30.0um'</category>
+   <cell>OS0065</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (819.95,109.582;819.95,174.35)/(809.75,174.35;809.75,109.582)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.3.3 : Minimum bonding pad metal spacing to Metal2 violations = 30.0um'</category>
+   <cell>OS0065</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1521.95,107.582;1521.95,126.8)/(1509.75,126.8;1509.75,107.582)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.3.3 : Minimum bonding pad metal spacing to Metal2 violations = 30.0um'</category>
+   <cell>OS0065</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1537.55,91.998;1537.55,123.1)/(1509.75,123.1;1509.75,91.998)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'10.3.3 : Minimum bonding pad metal spacing to Metal2 violations = 30.0um'</category>
+   <cell>riscv16</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>edge-pair: (1040.35,118;1040.35,84.35)/(1069.75,84.35;1069.75,118)</value>
+   </values>
+  </item>
+ </items>
+</report-database>
