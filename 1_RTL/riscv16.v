@@ -20,8 +20,8 @@ module riscv16 (
     reg [15:0] inst_reg;
 
     // Duplicate high-fanout in_sel across lower/upper instruction bytes
-    (* keep = "true" *) wire in_sel_lo;
-    (* keep = "true" *) wire in_sel_hi;
+    wire in_sel_lo;
+     wire in_sel_hi;
     assign in_sel_lo = in_sel;
     assign in_sel_hi = in_sel;
 
@@ -93,8 +93,8 @@ module riscv16 (
                   (opcode == OP_XORI) || (opcode == OP_SLTI) || (opcode == OP_LW)   ||
                   (opcode == OP_SW);
 
-    (* keep = "true" *) wire is_imm_lo;
-    (* keep = "true" *) wire is_imm_hi;
+    wire is_imm_lo;
+    wire is_imm_hi;
     assign is_imm_lo = is_imm;
     assign is_imm_hi = is_imm;
 
